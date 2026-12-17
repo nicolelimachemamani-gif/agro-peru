@@ -11,8 +11,6 @@ st.set_page_config(
     initial_sidebar_state="collapsed",
 )
 
-POWERBI_URL = ""  # Pegar aquí el enlace "Publicar en la web" de Power BI
-
 VERDE_OSCURO = "#14532D"
 VERDE = "#1B5E20"
 VERDE_MEDIO = "#2E7D32"
@@ -285,12 +283,11 @@ st.markdown(
     unsafe_allow_html=True,
 )
 
-t1, t2, t3, t4, t5, t6 = st.tabs([
+t1, t2, t3, t4, t5 = st.tabs([
     "📊 Panorama",
     "📈 Tendencias",
     "🌱 Por cultivo",
     "🔮 Pronóstico",
-    "📉 Power BI",
     "ℹ️ Proyecto",
 ])
 
@@ -963,28 +960,9 @@ with t4:
         )
 
 # ---------------------------------------------------------------------------
-# TAB 5: POWER BI
+# TAB 5: PROYECTO Y METODOLOGÍA
 # ---------------------------------------------------------------------------
 with t5:
-    if POWERBI_URL:
-        st.components.v1.iframe(POWERBI_URL, height=740)
-    else:
-        st.markdown(
-            """<div class="info-panel" style="text-align:center;padding:38px 24px;">
-                <div style="font-size:2.4rem;margin-bottom:8px;">📉</div>
-                <h3 style="margin:0 0 8px 0;color:#132A1E;">Dashboard de Power BI pendiente de enlace</h3>
-                <p style="color:#52655A;max-width:560px;margin:0 auto 14px auto;">
-                    Cuando publiques tu reporte en Power BI (<b>Archivo → Insertar informe → Publicar en la web</b>),
-                    pega el enlace en <code>POWERBI_URL</code> dentro de <code>app.py</code> y haz push a <code>main</code>.
-                </p>
-            </div>""",
-            unsafe_allow_html=True,
-        )
-
-# ---------------------------------------------------------------------------
-# TAB 6: PROYECTO Y METODOLOGÍA
-# ---------------------------------------------------------------------------
-with t6:
     c_a, c_b = st.columns(2, gap="large")
     with c_a:
         st.markdown(
