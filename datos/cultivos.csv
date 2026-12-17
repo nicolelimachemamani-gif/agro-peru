@@ -1,0 +1,29 @@
+﻿cultivo,pendiente_sen_miles_t_anio,tau,p_valor,tendencia,mes_pico,mes_bajo,modelo,MAE,MAPE,produccion_ultimo_anio
+Aceituna,9.26,0.404,0.0158,Creciente,May,Ene,SARIMA,13.41,,305.320238
+Ajo,2.26,0.637,0.0001,Creciente,Nov,Feb,Ingenuo estacional,1.5,39.83,102.671275
+Alfalfa,101.09,0.766,0.0,Creciente,Abr,Ago,Ingenuo estacional,29.05,3.74,7793.20081
+Arroz Cáscara,50.68,0.754,0.0,Creciente,Jun,Ago,SARIMA,67.32,15.96,3520.95055
+Ave,82.03,0.965,0.0,Creciente,Dic,Feb,SARIMA,4.09,2.1,2390.822274205764
+Cacao,9.38,0.965,0.0,Creciente,Jun,Ene,Ingenuo estacional,1.71,10.5,176.198139
+Café,6.9,0.614,0.0001,Creciente,Jun,Dic,Ingenuo estacional,1.43,11.46,369.604001
+Caña de Azúcar,36.83,0.193,0.2669,Sin tendencia,Oct,Abr,Holt-Winters,79.96,9.87,10452.80023906703
+Cebolla,-7.62,-0.31,0.0684,Sin tendencia,Ago,Mar,Holt-Winters,6.64,12.33,618.90841
+Espárrago,-0.15,-0.041,0.836,Sin tendencia,Oct,Jun,Ingenuo estacional,1.23,5.02,328.681189
+Huevos,16.89,0.953,0.0,Creciente,Dic,Feb,Ingenuo estacional,0.27,0.64,511.7538611265203
+Leche,45.41,0.965,0.0,Creciente,May,Nov,Holt-Winters,8.08,4.0,2388.574585171804
+Limón,8.42,0.626,0.0001,Creciente,Mar,Set,Holt-Winters,1.72,5.2,359.30046
+Mandarina,30.24,0.906,0.0,Creciente,Jun,Ene,SARIMA,3.46,16.0,596.050271
+Mango,9.49,0.485,0.0032,Creciente,Ene,Jul,SARIMA,7.9,29.42,542.610868
+Maíz Amarillo Duro,3.54,0.205,0.2378,Sin tendencia,Jul,Abr,SARIMA,11.56,9.97,1324.328382
+Maíz Amiláceo,5.58,0.708,0.0,Creciente,Jun,Ene,SARIMA,5.25,37.88,374.076225
+Naranja,13.53,0.86,0.0,Creciente,Jul,Ene,SARIMA,2.1,4.83,538.652134
+Otros Pecuarios,-0.02,-0.064,0.73,Sin tendencia,Mar,Oct,Ingenuo estacional,0.22,1.68,150.1115725745055
+Palma Aceitera,77.6,0.953,0.0,Creciente,Oct,Jun,Holt-Winters,13.44,10.49,1559.71307
+Papa,167.18,0.93,0.0,Creciente,May,Ago,Ingenuo estacional,65.51,11.4,6978.366629
+Plátano,29.5,0.684,0.0,Creciente,Dic,Ago,SARIMA,4.88,2.68,2217.066181
+Porcino,7.84,0.977,0.0,Creciente,Dic,Feb,SARIMA,0.65,2.82,290.1641892577071
+Quinua,5.28,0.708,0.0,Creciente,Abr,Feb,Holt-Winters,1.68,21.92,120.271816
+Tomate,2.18,0.275,0.1082,Sin tendencia,Dic,May,SARIMA,3.23,16.56,242.584488
+Uva,47.74,0.918,0.0,Creciente,Dic,Jul,Ingenuo estacional,13.75,22.61,1075.356616
+Vacuno,4.12,0.626,0.0001,Creciente,May,Ene,Holt-Winters,0.65,1.86,415.8135803966893
+Yuca,20.42,0.766,0.0,Creciente,Nov,Mar,SARIMA,6.64,5.61,1461.870107

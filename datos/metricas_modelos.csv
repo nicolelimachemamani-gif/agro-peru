@@ -1,0 +1,85 @@
+﻿cultivo,modelo,MAE,RMSE,MAPE
+Aceituna,Ingenuo estacional,21.73,32.63,
+Aceituna,Holt-Winters,14.92,20.81,
+Aceituna,SARIMA,13.41,19.46,
+Ajo,Ingenuo estacional,1.5,2.19,39.83
+Ajo,Holt-Winters,1.98,2.84,84.72
+Ajo,SARIMA,1.71,2.5,57.94
+Alfalfa,Ingenuo estacional,29.05,47.88,3.74
+Alfalfa,Holt-Winters,34.18,40.96,4.67
+Alfalfa,SARIMA,33.05,46.2,4.03
+Arroz Cáscara,Ingenuo estacional,104.81,171.57,25.24
+Arroz Cáscara,Holt-Winters,79.93,128.95,23.77
+Arroz Cáscara,SARIMA,67.32,126.12,15.96
+Ave,Ingenuo estacional,8.46,9.08,4.25
+Ave,Holt-Winters,4.4,5.16,2.25
+Ave,SARIMA,4.09,4.62,2.1
+Cacao,Ingenuo estacional,1.71,2.25,10.5
+Cacao,Holt-Winters,1.86,2.45,12.31
+Cacao,SARIMA,1.94,2.81,10.52
+Café,Ingenuo estacional,1.43,2.15,11.46
+Café,Holt-Winters,4.41,6.54,28.39
+Café,SARIMA,1.51,2.08,8.6
+Caña de Azúcar,Ingenuo estacional,121.78,144.78,15.0
+Caña de Azúcar,Holt-Winters,79.96,96.61,9.87
+Caña de Azúcar,SARIMA,90.65,110.27,10.81
+Cebolla,Ingenuo estacional,7.65,9.53,16.13
+Cebolla,Holt-Winters,6.64,8.51,12.33
+Cebolla,SARIMA,7.42,8.75,14.29
+Espárrago,Ingenuo estacional,1.23,1.53,5.02
+Espárrago,Holt-Winters,1.43,1.71,5.69
+Espárrago,SARIMA,1.67,2.04,6.88
+Huevos,Ingenuo estacional,0.27,0.28,0.64
+Huevos,Holt-Winters,0.3,0.37,0.71
+Huevos,SARIMA,0.54,0.58,1.26
+Leche,Ingenuo estacional,10.76,11.55,5.37
+Leche,Holt-Winters,8.08,8.23,4.0
+Leche,SARIMA,10.83,11.03,5.35
+Limón,Ingenuo estacional,2.41,3.18,7.02
+Limón,Holt-Winters,1.72,2.33,5.2
+Limón,SARIMA,4.01,4.42,12.97
+Mandarina,Ingenuo estacional,3.67,4.81,13.14
+Mandarina,Holt-Winters,4.01,5.28,29.79
+Mandarina,SARIMA,3.46,4.59,16.0
+Mango,Ingenuo estacional,22.27,41.85,45.07
+Mango,Holt-Winters,34.14,35.24,1341.12
+Mango,SARIMA,7.9,12.45,29.42
+Maíz Amarillo Duro,Ingenuo estacional,12.9,16.39,12.01
+Maíz Amarillo Duro,Holt-Winters,12.45,16.39,11.24
+Maíz Amarillo Duro,SARIMA,11.56,16.08,9.97
+Maíz Amiláceo,Ingenuo estacional,6.18,13.13,39.22
+Maíz Amiláceo,Holt-Winters,6.08,9.39,213.93
+Maíz Amiláceo,SARIMA,5.25,8.94,37.88
+Naranja,Ingenuo estacional,2.37,3.18,5.4
+Naranja,Holt-Winters,2.28,3.15,5.31
+Naranja,SARIMA,2.1,2.9,4.83
+Otros Pecuarios,Ingenuo estacional,0.22,0.26,1.68
+Otros Pecuarios,Holt-Winters,0.28,0.31,2.2
+Otros Pecuarios,SARIMA,0.28,0.32,2.16
+Palma Aceitera,Ingenuo estacional,16.3,19.87,12.09
+Palma Aceitera,Holt-Winters,13.44,14.51,10.49
+Palma Aceitera,SARIMA,20.87,25.28,15.43
+Papa,Ingenuo estacional,65.51,93.79,11.4
+Papa,Holt-Winters,73.28,128.71,10.36
+Papa,SARIMA,92.79,152.58,13.26
+Plátano,Ingenuo estacional,5.49,6.31,2.99
+Plátano,Holt-Winters,7.91,8.9,4.34
+Plátano,SARIMA,4.88,5.86,2.68
+Porcino,Ingenuo estacional,0.96,0.97,4.06
+Porcino,Holt-Winters,1.66,1.89,7.2
+Porcino,SARIMA,0.65,0.73,2.82
+Quinua,Ingenuo estacional,3.24,5.13,36.2
+Quinua,Holt-Winters,1.68,2.81,21.92
+Quinua,SARIMA,3.06,5.32,35.01
+Tomate,Ingenuo estacional,5.33,7.22,25.15
+Tomate,Holt-Winters,5.03,6.49,28.94
+Tomate,SARIMA,3.23,3.85,16.56
+Uva,Ingenuo estacional,13.75,23.39,22.61
+Uva,Holt-Winters,19.83,26.43,54.55
+Uva,SARIMA,15.27,22.24,31.94
+Vacuno,Ingenuo estacional,1.27,1.34,3.62
+Vacuno,Holt-Winters,0.65,0.9,1.86
+Vacuno,SARIMA,0.92,1.11,2.6
+Yuca,Ingenuo estacional,9.09,12.44,7.58
+Yuca,Holt-Winters,7.51,10.39,6.69
+Yuca,SARIMA,6.64,8.71,5.61
